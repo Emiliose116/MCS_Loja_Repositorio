@@ -1,0 +1,27 @@
+# Secretos y configuración local (NUNCA se suben)
+.env
+.env.*
+!.env.example
+
+# Python y Node
+venv/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+node_modules/
+
+# Datos y archivos generados
+*.dump
+*.sql.gz
+observatorio_loja_*.zip
+respaldo_*.zip
+logs/
+*.log
+
+# Equipo y sistema
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.zip

@@ -1,0 +1,10 @@
+venv/
+.venv/
+.env
+.git/
+.github/
+docs/
+pruebas_frontend/
+node_modules/
+__pycache__/
+*.pyc
